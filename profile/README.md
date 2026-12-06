@@ -5,7 +5,7 @@
 Diane keeps the decisions, discoveries and hard-earned lessons from your agent sessions, hands them to the agent when a new session starts, and keeps the memory tidy on its own: duplicates merged, stale notes archived, contradictions flagged, every change versioned.
 
 ```bash
-npx github:diane-memory/diane-memory
+npx diane-memory
 ```
 
 One command signs you in and connects Claude Code and Codex.
